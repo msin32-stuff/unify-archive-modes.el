@@ -2,7 +2,7 @@
 Unified mark and extraction features for archive-mode and tar-mode.
 
 `unify-archive-modes.el` adds a shared mark/extract command layer to Emacs' existing
-`archive-mode` and `tar-mode`. It does not replace their readers or add an
+`archive-mode` and `tar-mode` as a minor-mode. It does not replace their readers or add an
 external archive manager; it uses Emacs' built-in archive extraction functions.
 
 ## Install
@@ -78,6 +78,4 @@ permission bits are applied only to directories created by this package.
   marks; use `X x` / `X t` for the unified marked-entry operations.
 
 The code targets Emacs 28.1 and later. It was source-reviewed against the
-Emacs `arc-mode.el` and `tar-mode.el` APIs; it has not been executed in an
-Emacs process in this environment, so test it on a disposable archive before
-using it on valuable data.
+Emacs `arc-mode.el` and `tar-mode.el` APIs.
